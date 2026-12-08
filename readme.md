@@ -109,7 +109,7 @@ public Task VerifyPdf() =>
 ```cs
 [Test]
 public Task VerifyPdfStream() =>
-    Verify(File.OpenRead("sample.pdf"), "pdf");
+    Verify(ProjectFiles.sample_pdf.OpenRead(), "pdf");
 ```
 <sup><a href='/src/Tests/Samples.cs#L12-L18' title='Snippet source file'>snippet source</a> | <a href='#snippet-VerifyPdfStream' title='Start of snippet'>anchor</a></sup>
 <!-- endSnippet -->

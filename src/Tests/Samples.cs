@@ -13,7 +13,7 @@ public class Samples
 
     [Test]
     public Task VerifyPdfStream() =>
-        Verify(File.OpenRead("sample.pdf"), "pdf");
+        Verify(ProjectFiles.sample_pdf.OpenRead(), "pdf");
 
     #endregion
 
